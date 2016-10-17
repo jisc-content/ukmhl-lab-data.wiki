@@ -10,6 +10,6 @@ To enable easy access to relevant data during the live lab this github site has 
 #Accessing the data
 We provide three mechanisms for accessing the UK Medical Heritage Library texts and the associated metadata. Follow the links below to find out more about each of the options:
 
-* The Jisc Historical Texts platform web site
+* [The Jisc Historical Texts platform web site](https://github.com/jisc-content/ukmhl-lab-data/wiki/Accessing-the-UK-Medical-Heritage-library-via-the-Jisc-Historical-Texts-platform-web-site)
 * The Jisc Historical Texts platform API
 * This Github site
