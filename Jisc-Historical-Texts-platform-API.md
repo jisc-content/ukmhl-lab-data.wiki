@@ -15,7 +15,7 @@ Common search indexes include:
 | lifecycle.publication.publisher.name.value_text | Index of publisher names |
 | lifecycle.publication.place.name.value_text | Index of publication places | 
 
-You can do a simple search using these indexes using URLs of the form https://ukmhl.historicaltexts.jisc.ac.uk/elasticsearch/ukmhl/_search?q=<index>:<search term>
+You can do a simple search using these indexes using URLs of the form ```https://ukmhl.historicaltexts.jisc.ac.uk/elasticsearch/ukmhl/_search?q=<index>:<search term>```
 
 For example the URL:
 https://ukmhl.historicaltexts.jisc.ac.uk/elasticsearch/ukmhl/_search?q=subject_all_text:hygiene
