@@ -5,7 +5,7 @@ Alternatively if you are used to using Github, you can download the data by clon
 The data on this site consists of:
 
 * A CSV file containing metadata for all items in the collection
- * The structure of the CSV file is documented at ...
+ * The structure of the CSV file is documented at https://github.com/jisc-content/ukmhl-lab-data/wiki/Publications-metadata-CSV
 * Full text of selected items from the collection grouped into three subject-based subsets: 
  * Anatomy subset (???? texts)
  * Surgery subset (???? texts)
