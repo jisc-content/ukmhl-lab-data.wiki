@@ -18,14 +18,21 @@ The three subject-based data sets have been created simply by finding all texts 
 
 The data in this repository is overall structured as follows:
 ```
-|<root dir>
-|-- <metadata for all works>.csv
-|-- <subject subset dir>
-    |-- publications.csv [bibliographic metadata for items in the subset]
-    |-- <publications>
-        |-- <directory per work>
+|<root director>
+|-- <metadata for all publications>.csv
+|-- <subject subset directory>
+    |-- publications.csv [bibliographic metadata for publications in the subset]
+    |-- publications
+        |-- <directory per publication named by publication ID>
             |-- pages.csv [list of pages in the publication including associated metadata]
-            |-- <work fulltext>.txt
-            |-- <Page Directory>
-                |-- <full text file per page>.txt
+            |-- <work fulltext named by publication ID>.txt
+            |-- pages
+                |-- <full text file per page named by page ID>.txt
 ```
+In each subject subset directory there is a file called 'publications.csv' - this contains a list of the publications in the subset. This file contains a line per publication in the subset and includes an 'id' for each publication. The 'publications' directory within the subject subset contains a set of directories named using the publication id - one per publication.
+
+In turn a directory named with a publication ID contains:
+
+* A text file (named with the publication ID) containing the full text of the whole publication
+* A csv file listing all the pages in the publication, including the page ID
+* A directory called 'pages' which contains one text file per page in the publication. These files are named using the page ID and contain the text of each page in the publication
