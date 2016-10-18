@@ -31,7 +31,7 @@ The columns and a definition of their contents are listed below:
 | image count  | No | No | Number of page images in the digitised item (sometimes one page image can consist of multiple pages)  |
 | page numbers  | No | No | Whether there are page numbers in the digitised item (true/false) |
 | illustrated  | No | No | Whether the item contains illustrations (true/false)  |
-| toc  | No | No | ????  |
+| toc  | No | No | URL for a file containing table of contents for the item, as a JSON encoded list |
 | thumb  | No | No | URL for a thumbnail representing the item on the Jisc Historical Texts platform |
 | pdf  | No | No | URL for a PDF of the full text of the item on the Jisc Historical Texts platform  |
 | epub  | No | No | URL for an ePub (ebook) version of the full text of the item on the Jisc Historical Texts platform  |
