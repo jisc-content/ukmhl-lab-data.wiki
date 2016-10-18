@@ -29,10 +29,10 @@ The data in this repository is overall structured as follows:
             |-- pages
                 |-- <full text file per page named by page ID>.txt
 ```
-In each subject subset directory there is a file called 'publications.csv' - this contains a list of the publications in the subset. This file contains a line per publication in the subset and includes an 'id' for each publication. The 'publications' directory within the subject subset contains a set of directories named using the publication id - one per publication.
+In each subject subset directory there is a [csv file called 'publications.csv' listing all of the publications in the subset](https://github.com/jisc-content/ukmhl-lab-data/wiki/Publications-metadata-CSV), including an 'id' for each publication. The 'publications' directory within the subject subset contains a set of directories named using the publication id - one per publication.
 
 In turn a directory named with a publication ID contains:
 
 * A text file (named with the publication ID) containing the full text of the whole publication
-* A csv file listing all the pages in the publication, including the page ID
+* A [csv file called 'pages.csv' listing all the pages in the publication](https://github.com/jisc-content/ukmhl-lab-data/wiki/Page-metadata-CSV), including the page ID
 * A directory called 'pages' which contains one text file per page in the publication. These files are named using the page ID and contain the text of each page in the publication
