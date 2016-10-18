@@ -24,3 +24,4 @@ finds all records which have a subject term of 'hygiene' (as allocated by the li
 
 The results returned from this type of search will be JSON documents for either [publications](https://github.com/jisc-content/ukmhl-lab-data/wiki/Publication-metadata-JSON), or in some cases [pages](https://github.com/jisc-content/ukmhl-lab-data/wiki/Page-record-JSON)
 
+The ElasticSearch API can be used to do sophisticated querying across the UK Medical Heritage Library texts. Looking at the ElasticSearch queries that are submitted when searching from the Jisc Historical Texts platform web interface (which can be seen in a browser developer console) may provide a [good starting point for writing your own queries](https://github.com/jisc-content/ukmhl-lab-data/wiki/Example-ElasticSearch-query).
