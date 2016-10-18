@@ -1,4 +1,6 @@
-The full bibliographic metadata for each publication is available in JSON. There is a commented sample given below:
+The full bibliographic metadata for each publication is available in JSON. These records are stored in a search/indexing software package called 'Elasticsearch' and some fields in the full metadata relate to Elasticsearch rather than directly to the descriptive metadata of the publication.
+
+The following is a sample record to demonstrate the information that you can retrieve:
 ```
 {
   "_index": "ukmhl",
@@ -20,7 +22,7 @@ The full bibliographic metadata for each publication is available in JSON. There
       "uuid": "9eadd0d4-87e4-3d56-9ccf-43ae56fcf9b7",
       "valid": true
     },
-    "collections": [
+    "collections": [ 
       {
         "@link": {
           "type": "literal"
