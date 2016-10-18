@@ -1,5 +1,6 @@
 The following ElasticSearch query is one generated from the Jisc Historical Texts web search interface. It searches for books published between 1700 and 1800, written by an author called 'Moxon', with the word 'cooking' in either the publication metadata or full text. It retrieves only 'publication' records (not pages) and aggregates them by year of publication:
-'''
+
+```
 {
   "query": {
     "filtered": {
