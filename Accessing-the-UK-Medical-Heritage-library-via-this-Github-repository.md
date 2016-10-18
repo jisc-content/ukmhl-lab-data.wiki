@@ -7,9 +7,9 @@ The data on this site consists of:
 * A CSV file containing metadata for all items in the collection
  * The structure of the CSV file is documented at https://github.com/jisc-content/ukmhl-lab-data/wiki/Publications-metadata-CSV
 * Full text of selected items from the collection grouped into three subject-based subsets: 
- * Anatomy subset (???? texts)
- * Surgery subset (???? texts)
- * Cooking subset (??? texts)
+ * Anatomy subset (656 texts)
+ * Surgery subset (418 texts)
+ * Cooking subset (474 texts)
 
 The three subject-based data sets have been created simply by finding all texts which have been allocated the subject words 'Anatomy', 'Surgery' or 'Cooking' by the libraries which hold the original printed items. For each item the text from the item is provided in two ways:
 
