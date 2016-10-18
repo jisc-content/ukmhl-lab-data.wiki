@@ -21,11 +21,11 @@ The data in this repository is overall structured as follows:
 |<root dir>
 |-- <metadata for all works>.csv
 |-- <subject subset dir>
-    |-- <metadata for works in collection>.csv
-    |-- <works dir>
-        |-- <full text file per work>.txt
+    |-- publications.csv [bibliographic metadata for items in the subset]
+    |-- <publications>
         |-- <directory per work>
-            |-- page metadata file
+            |-- pages.csv [list of pages in the publication including associated metadata]
+            |-- <work fulltext>.txt
             |-- <Page Directory>
                 |-- <full text file per page>.txt
 ```
