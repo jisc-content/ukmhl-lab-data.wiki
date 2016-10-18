@@ -3,6 +3,7 @@ The page metadata is made available as a comma-separated value (CSV) file with U
 The page level metadata does not describe the content of the page, but provides information about the page (e.g. page number) and links to more information and digitised content.
 
 The columns and a definition of their contents are listed below:
+
 | Column Header | Definition |
 | ------------- | ------------- |
 | id | Unique identifier for the page on the Jisc Historical Texts platform |
