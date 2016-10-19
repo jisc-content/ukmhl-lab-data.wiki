@@ -14,7 +14,6 @@ The columns and a definition of their contents are listed below:
 | url  | No | No | URL which links to the view of the item in the Jisc Historical Texts platform web interface  |
 | record  | No | No | URL which links to the full metadata for the item on the Jisc Historical Texts platform (in JSON - [further documentation on the full metadata record available](https://github.com/jisc-content/ukmhl-lab-data/wiki/Publication-metadata-JSON)) |
 | summary title  | No | No | A single simple title for the item  |
-| titles  | Yes | Yes | Where there are multiple titles, this field provides a list of the titles with the type (e.g. Uniform title. See https://www.loc.gov/marc/bibliographic/bd20x24x.html for more information about how titles maybe broken into types)   |
 | identifiers  | Yes | Yes | A list of identifiers for the item  (often assigned by the owning library) |
 | collection  | Yes | No | Library collection which has the print copy of the item |
 | authors  | Yes | No | List of authors usually formatted as "surname, name"  |
