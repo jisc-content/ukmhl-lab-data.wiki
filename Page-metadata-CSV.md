@@ -10,7 +10,7 @@ The columns and a definition of their contents are listed below:
 | record | URL which links to the full page information for the item on the Jisc Historical Texts platform (in JSON - [further documentation on the page record available](https://github.com/jisc-content/ukmhl-lab-data/wiki/Page-metadata-JSON))  |
 | sequence | Position of the page in the overall publication. To find the  |
 | page number | Page number of the page in the publication (n.b. not all pages are numbered, so this cannot be used to put the pages in sequence - use the 'sequence' column to order the pages |
-| group | ? |
+| group | ID of Publication to which page belongs |
 | coordinates | ? |
 | thumb | URL for a thumbnail image of the digitised page | 
 | zoom | URL for the digitised page in JPEG2000 format |
