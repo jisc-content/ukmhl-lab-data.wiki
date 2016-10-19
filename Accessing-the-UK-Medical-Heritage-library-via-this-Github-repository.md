@@ -1,4 +1,4 @@
-In order to give easy access to selected metadata and full text for the UK Medical Heritage library, data has been extracted from the Historical Texts platform and made available directly on this github site. You can download all the data by clicking the following link: https://github.com/jisc-content/ukmhl-lab-data/archive/master.zip
+In order to give easy access to selected metadata and full text for the UK Medical Heritage library, data has been extracted from the Historical Texts platform and made available directly on this github site. You can download all the data by clicking the following link: https://github.com/jisc-content/ukmhl-lab-data/archive/v1.0.zip
 
 Alternatively if you are used to using Github, you can download the data by cloning the git hub repository.
 
