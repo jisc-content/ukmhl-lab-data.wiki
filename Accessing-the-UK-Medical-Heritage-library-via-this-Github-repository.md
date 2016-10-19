@@ -25,7 +25,7 @@ The data in this repository is overall structured as follows:
     |-- publications
         |-- <directory per publication named by publication ID>
             |-- pages.csv [list of pages in the publication including associated metadata]
-            |-- <work fulltext named by publication ID>.txt
+            |-- text.txt [full text of publication]
             |-- pages
                 |-- <full text file per page named by page ID>.txt
 ```
