@@ -18,7 +18,7 @@ The three subject-based data sets have been created simply by finding all texts 
 
 The data in this repository is overall structured as follows:
 ```
-|<root director>
+|<root directory>
 |-- <metadata for all publications>.csv
 |-- <subject subset directory>
     |-- publications.csv [bibliographic metadata for publications in the subset]
