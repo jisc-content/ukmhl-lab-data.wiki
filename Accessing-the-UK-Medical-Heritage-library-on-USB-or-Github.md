@@ -7,8 +7,8 @@ The files on the USB/this site are as follows:
  * Read a [description of the content of the publications CSV file](https://github.com/jisc-content/ukmhl-lab-data/wiki/Publications-metadata-CSV)
 * Three subsets of data specially created for this event each in its own directory:
  * **Anatomy** (656 publications)
- * **Surgery** (417 texts)
- * **Cooking** (473 texts)
+ * **Surgery** (417 publications)
+ * **Cooking** (473 publications)
 
 The three subject-based data sets have been created simply by finding all texts which have been allocated the subject words 'Anatomy', 'Surgery' or 'Cooking' by the libraries which hold the original printed items. Each of the directories contain:
 
