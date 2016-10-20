@@ -1,38 +1,21 @@
-In order to give easy access to selected metadata and full text for the UK Medical Heritage library, data has been extracted from the Historical Texts platform and made available directly on this github site. You can download all the data by clicking the following link: https://github.com/jisc-content/ukmhl-lab-data/archive/v1.0.zip
+In order to give easy access to selected metadata and full text for the UK Medical Heritage library, data has been extracted from the Historical Texts platform and made available directly on a USB stick. The same data is also available for download from this Github site.
 
-Alternatively if you are used to using Github, you can download the data by cloning the git hub repository.
+N.B. If you are used to using git please note that you may need [Git-LFS installed](https://git-lfs.github.com) to use git successfully with this repository due to the size of the zip files that store the data.
 
-The data on this site consists of:
+The files on the USB/this site are as follows:
 
-* A CSV file containing metadata for all items in the collection
- * The structure of the CSV file is documented at https://github.com/jisc-content/ukmhl-lab-data/wiki/Publications-metadata-CSV
-* Full text of selected items from the collection grouped into three subject-based subsets: 
- * Anatomy subset (656 texts)
- * Surgery subset (417 texts)
- * Cooking subset (473 texts)
+* publications.csv.zip - this is a zipped csv file of metadata for all the publications in the UK Medical Heritage library
+ * Read a [description of the content of the publications CSV file](https://github.com/jisc-content/ukmhl-lab-data/wiki/Publications-metadata-CSV)
+* Three subsets of data specially created for this event each in its own directory:
+ * Anatomy (656 publications)
+ * Surgery (417 texts)
+ * Cooking (473 texts)
 
-The three subject-based data sets have been created simply by finding all texts which have been allocated the subject words 'Anatomy', 'Surgery' or 'Cooking' by the libraries which hold the original printed items. For each item the text from the item is provided in two ways:
+The three subject-based data sets have been created simply by finding all texts which have been allocated the subject words 'Anatomy', 'Surgery' or 'Cooking' by the libraries which hold the original printed items. Each of the directories contain:
 
-* A single file containing the full text of the whole item
-* A directory which contains one text file per page of the text
-
-The data in this repository is overall structured as follows:
-```
-|<root directory>
-|-- <metadata for all publications>.csv
-|-- <subject subset directory>
-    |-- publications.csv [bibliographic metadata for publications in the subset]
-    |-- publications
-        |-- <directory per publication named by publication ID>
-            |-- pages.csv [list of pages in the publication including associated metadata]
-            |-- text.txt [full text of publication]
-            |-- pages
-                |-- <full text file per page named by page ID>.txt
-```
-In each subject subset directory there is a [csv file called 'publications.csv' listing all of the publications in the subset](https://github.com/jisc-content/ukmhl-lab-data/wiki/Publications-metadata-CSV), including an 'id' for each publication. The 'publications' directory within the subject subset contains a set of directories named using the publication id - one per publication.
-
-In turn a directory named with a publication ID contains:
-
-* A text file (named with the publication ID) containing the full text of the whole publication
-* A [csv file called 'pages.csv' listing all the pages in the publication](https://github.com/jisc-content/ukmhl-lab-data/wiki/Page-metadata-CSV), including the page ID
-* A directory called 'pages' which contains one text file per page in the publication. These files are named using the page ID and contain the text of each page in the publication
+* publications.csv.zip - a zipped csv file of metadata for the publications in the particular subset
+ * Read a [description of the content of the publications CSV file](https://github.com/jisc-content/ukmhl-lab-data/wiki/Publications-metadata-CSV)
+* texts.zip - a zip file containing text files (one per publication) containing the full text of the publication
+ * Read a [description of the content of texts.zip is available](https://github.com/jisc-content/ukmhl-lab-data/wiki/Content-of-texts-zip)
+* pages.zip - a zip file containing text files (one per page) containing the full text of each page
+ * Read a [description of the content of pages.zip is available](https://github.com/jisc-content/ukmhl-lab-data/wiki/Content-of-pages-zip)
