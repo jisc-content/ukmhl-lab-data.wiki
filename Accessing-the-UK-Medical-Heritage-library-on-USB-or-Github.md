@@ -20,15 +20,15 @@ The three subject-based data sets have been created simply by finding all texts 
 * **pages.zip** - a zip file containing text files (one per page) containing the full text of each page
  * Read a [description of the content of pages.zip](https://github.com/jisc-content/ukmhl-lab-data/wiki/Content-of-pages-zip)
 
-If you unzip each of the files in one of the subject-based directories you will have a directory structure as follows:
+If you unzip each of the files in one of the subject-based directories you will have a directory structure as illustrated below. The files/directories marked with '*' are initially zipped:
 ```
 |-- cooking
-    |-- publications.csv
-    |-- texts
+    |-- publications.csv *
+    |-- texts *
         |-- ukmhl-b20385468.txt
         |-- ukmhl-b20386059.txt
         |-- ukmhl-....
-    |-- pages
+    |-- pages *
         |-- ukmhl-b20385468
             |-- pages.csv
             |-- ukmhl-b20385468-1.txt
