@@ -11,6 +11,8 @@ The columns and a definition of their contents are listed below:
 | sequence | Position of the page in the overall publication. To find the  |
 | page number | Page number of the page in the publication (n.b. not all pages are numbered, so this cannot be used to put the pages in sequence - use the 'sequence' column to order the pages |
 | group | ID of Publication to which page belongs |
-| coordinates | ? |
 | thumb | URL for a thumbnail image of the digitised page | 
 | zoom | URL for the digitised page in JPEG2000 format |
+| illustrations | List of URLs of illustrations/images that have been automatically extracted from the page. This may not be the full set of illustrations in the item and may contain images that are not illustrations - this is down to the reliability of the OCR (Optical Character Recognition) software used to recognise both text and images in the digitised items |
+
+The 'illustrations' column can contain multiple values in a single row (when multiple illustrations/images have been extracted from a single page). In these cases the values in the cell are separated from each other by the pipe character |
