@@ -1,7 +1,6 @@
 In order to give easy access to selected metadata and full text for the UK Medical Heritage library some subsets of the collection have been extracted from the Historical Texts platform and made available directly on a USB stick. The same data is also available for download from this Github site.
 
-N.B. If you are used to using git please note that you may need [Git-LFS installed](https://git-lfs.github.com) to use git successfully with this repository due to the size of the zip files that store the data.
-
+N.B. Due to the large file sizes you cannot use the Github option to 'download this repository as a zip file'. Additionally you will need to use git with [Git-LFS installed](https://git-lfs.github.com) to use git successfully with this repository due to the size of the zip files that store the data.
 The files on the USB/this site are as follows:
 
 * **publications.csv.zip** - this is a zipped csv file of metadata for all the publications in the UK Medical Heritage library
