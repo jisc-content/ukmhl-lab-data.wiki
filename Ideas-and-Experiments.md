@@ -8,4 +8,5 @@ This page is to record ideas and experiments with the UK Medical Heritage Librar
 * ...
 
 ## Experiments
-...
+* [Browse & tag images from cookery books using Google Sheets](https://docs.google.com/spreadsheets/d/1IDfFflmlNtmQTBYLf1IF_svl451ant-UnEjy_bcqLHo/edit?usp=sharing)
+* [Breakdown of Anatomy and Cookery books by language](https://docs.google.com/spreadsheets/d/176DyxyiOSCpwk_YAgsYcBQ_fDqyZ4ZllWGXnj99Q3jQ/edit?usp=sharing)
